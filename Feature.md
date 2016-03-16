@@ -40,7 +40,7 @@ Assets Storeにある[Simple Particle Pack](https://www.assetstore.unity3d.com/j
 
 ##key/key_event  
 Unityの練習用プロジェクト。KeyEventを利用することを目標としている(?)  
-AmpanManMarch(#AMarch)ディレクトリと目的は同一であるため統合すべき?
+[AmpanManMarch](#AMarch)ディレクトリと目的は同一であるため統合すべき?
 
 ##更に欲しいディレクトリ  
 * sounds  
